@@ -29,7 +29,7 @@ Data Analysis · Excel · SQL · Power BI · AI Automation · HTML · CSS · Jav
 ### Data & automation
 
 - [Fraud Detection Dashboard](https://github.com/miracle003-hub/fraud-detection-dashboard) — practice/sample project exploring fraud patterns in a dashboard.
-- [MTN Revenue Analytics](https://github.com/miracle003-hub/mtn-revenue-analytics) — practice/sample analytics project on telecom revenue performance.
+- [MTN Revenue Analytics](https://github.com/miracle003-hub/mtn-customer-revenue-analytics) — practice/sample analytics project on telecom revenue performance.
 - [Hotel Guest Assistant](https://github.com/miracle003-hub/Hotel-Guest-Assistant) — AI automation project for hotel guest support.
 
 ## Let's connect
